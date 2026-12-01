@@ -394,6 +394,54 @@ body{background:radial-gradient(ellipse at 12% 0%,#dce9f7 0%,transparent 38%),li
   }
 }
 
+
+/* V6.9 — zone de navigation mobile dimensionnée indépendamment du flex */
+@media (max-width: 650px) {
+  #sidebar.sidebar {
+    position: fixed !important;
+    inset: 0 auto 0 0 !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    display: block !important;
+    overflow: hidden !important;
+    padding: 26px 16px 18px !important;
+    overscroll-behavior: none;
+  }
+  #sidebar.sidebar > .brand {
+    position: relative !important;
+    margin: 0 !important;
+    padding: 0 9px 28px !important;
+  }
+  #sidebar.sidebar > .sidebar-scroll {
+    position: absolute !important;
+    top: 132px !important;
+    bottom: 88px !important;
+    left: 16px !important;
+    right: 10px !important;
+    width: auto !important;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    display: block !important;
+    overflow-y: scroll !important;
+    overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch !important;
+    overscroll-behavior-y: contain !important;
+    touch-action: pan-y !important;
+    scrollbar-width: thin;
+    padding: 0 4px 18px 0 !important;
+    pointer-events: auto !important;
+  }
+  #sidebar.sidebar > .side-bottom {
+    position: absolute !important;
+    left: 16px !important;
+    right: 16px !important;
+    bottom: 14px !important;
+    margin: 0 !important;
+    padding: 10px 4px 0 !important;
+    background: #173d68;
+  }
+}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
