@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Passons Notre Bac",
+  "short_name": "Notre Bac",
+  "description": "Espace numérique des étudiants de Génie Électrique — Bac 3",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#e8f0e9",
+  "theme_color": "#0b5b35",
+  "icons": [
+    {
+      "src": "/assets/blason-officiel.jpg?v=9",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
